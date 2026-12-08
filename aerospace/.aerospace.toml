@@ -147,10 +147,10 @@ alt-shift-l = ['join-with right', 'mode main']
 if.app-id = 'app.zen-browser.zen'
 run = ['move-node-to-workspace 1']
 
-# 2: terminal
+# 2: Ghostty (always). macOS tabs are separate windows to AeroSpace, so without this every new
+# tab lands on whatever workspace is focused. Use the quick terminal (caps-`) for a shell elsewhere.
 [[on-window-detected]]
 if.app-id = 'com.mitchellh.ghostty'
-if.during-aerospace-startup = true  # only sort the first window at login; later windows/tabs stay where you open them
 run = ['move-node-to-workspace 2']
 
 # 3: Chrome (always)
