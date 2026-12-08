@@ -15,7 +15,7 @@ clipboard-paste-protection = true
 shell-integration-features = cursor,sudo,title
 
 # Quick terminal: caps-lock-backtick (caps lock is Option) drops a terminal over any workspace.
-keybind = global:alt-grave=toggle_quick_terminal
+keybind = global:alt+grave=toggle_quick_terminal
 quick-terminal-position = top
 quick-terminal-screen = main
 quick-terminal-autohide = true
