@@ -36,4 +36,6 @@ for plist in "$DOT"/macos/LaunchAgents/*.plist; do
   echo "loaded ${name%.plist}"
 done
 
+bash "$DOT/macos/defaults.sh"
+
 echo "Done. Reload AeroSpace with alt-shift-; then esc, and open a new terminal."

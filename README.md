@@ -13,6 +13,7 @@ git clone https://github.com/Daryl-Echeazu/dotfiles ~/dotfiles && ~/dotfiles/ins
 | `ghostty/` | Terminal: Catppuccin Mocha, quick terminal on caps-lock-backtick |
 | `starship/` | Prompt config |
 | `git/.gitconfig` | Identity and the `gh` credential helper |
+| `macos/defaults.sh` | Keyboard repeat, screenshots to ~/Pictures/Screenshots, Finder/Dock tweaks |
 | `macos/LaunchAgents/` | Caps Lock → Option (`hidutil`, at login) and the hourly sync below |
 | `Brewfile` | Everything installed with Homebrew, regenerated on every sync |
 | `install.sh` | Brew bundle, Stow links (backs up existing files), LaunchAgents |
