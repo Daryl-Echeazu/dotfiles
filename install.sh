@@ -7,7 +7,7 @@
 
 set -euo pipefail
 DOT="$(cd "$(dirname "$0")" && pwd)"
-PACKAGES=(aerospace zsh git)
+PACKAGES=(aerospace zsh git ghostty starship)
 
 if ! command -v brew >/dev/null; then
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"

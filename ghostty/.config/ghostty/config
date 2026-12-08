@@ -1,0 +1,21 @@
+# Ghostty config. Lives in ~/dotfiles/ghostty (linked here by GNU Stow).
+# Reload: cmd-shift-,   Docs: https://ghostty.org/docs/config/reference
+
+theme = Catppuccin Mocha
+font-size = 14
+window-padding-x = 10
+window-padding-y = 8
+window-padding-balance = true
+macos-titlebar-style = tabs
+window-save-state = always
+
+mouse-hide-while-typing = true
+copy-on-select = clipboard
+clipboard-paste-protection = true
+shell-integration-features = cursor,sudo,title
+
+# Quick terminal: caps-lock-backtick (caps lock is Option) drops a terminal over any workspace.
+keybind = global:alt-grave=toggle_quick_terminal
+quick-terminal-position = top
+quick-terminal-screen = main
+quick-terminal-autohide = true

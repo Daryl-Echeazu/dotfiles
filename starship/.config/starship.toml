@@ -1,0 +1,33 @@
+# Starship prompt. Lives in ~/dotfiles/starship (linked here by GNU Stow).
+# Two lines: where you are (+ git / python / node), then a bare prompt character.
+
+add_newline = true
+format = "$directory$git_branch$git_status$python$nodejs$cmd_duration$line_break$character"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+style = "bold cyan"
+
+[git_branch]
+symbol = " "
+style = "bold purple"
+
+[git_status]
+style = "yellow"
+
+[python]
+symbol = " "
+format = "[$symbol($virtualenv )]($style)"
+
+[nodejs]
+symbol = " "
+
+[cmd_duration]
+min_time = 2000
+format = "[$duration]($style) "
+style = "dimmed white"
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
